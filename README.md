@@ -15,8 +15,7 @@
 <br />
 <br />
 
-Hi, I'm [Abdullah Mia](https://abdullahmia.me/), A motivated individual with in-depth knowledge of development technologies and tools, seeking a position in a growth-oriented company where I can utilize my skills to the expansion of the company while having the scope to develop my own proficiency.
-
+Hi, I'm [Abdullah Mia](https://abdullah.iam.bd/), Software Engineer currently at Tuliptech (Sep 2025 - Present), with prior experience at Banbox, Decent Themes, and Techdome Solutions. I build and maintain full-stack web applications using TypeScript, Next.js, React, Node.js, and NestJS, with hands-on work in PostgreSQL, MongoDB, Docker, and CI/CD.
 
 
   <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="400" height="320" />
@@ -28,7 +27,7 @@ Hi, I'm [Abdullah Mia](https://abdullahmia.me/), A motivated individual with in-
 - 🤔 I’m looking for help with Web Developer
 - 💬 Ask me about Front-end Development
 - ⚡ Fun fact: Eat | Sleep | Code 🔁
-- 📫 How to reach me: [@Abdullah Mia](https://twitter.com/abdullahmia71);
+- 📫 How to reach me: [@Abdullah Mia](https://www.linkedin.com/in/abdullahmia/);
 
 <!-- - 📝[Resume]() -->
 
