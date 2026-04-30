@@ -63,10 +63,3 @@ while (life) {
 <code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
 <code><img height="30" src="https://user-images.githubusercontent.com/57964315/129473342-00030f0d-3eaf-437c-86cc-a462904a125c.png"></code>
 <code><img height="30" src="https://user-images.githubusercontent.com/57964315/129473386-7e56e7b0-c0f5-4a90-b52e-5aaec85f4ce6.png"></code>
-
-
-
-
-<summary>📈 My GitHub Stats</summary>
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=abdullahmia&show_icons=true&theme=gotham" alt="abdullahmia" />
