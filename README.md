@@ -12,7 +12,7 @@
 <br />
 <br />
 
-Hi, I'm [Abdullah Mia](https://abdullah.iam.bd/), Full Stack Software Engineer based in Dhaka, Bangladesh (UTC+6), currently at TulipTech Ltd. (Sep 2025 – Present), with prior experience at Banbox, Decent Themes, and Techdome Solutions. I build and maintain full-stack web and mobile applications using TypeScript, Next.js, React, React Native, Node.js, and NestJS, backed by PostgreSQL, MongoDB, Redis, Docker, and CI/CD.
+Hi, I'm [Abdullah Mia](https://abdullah.iam.bd/), Full Stack Software Engineer based in Dhaka, Bangladesh (UTC+6), currently at TulipTech Ltd. (Sep 2025 – Present), with prior experience at Banbox and Techdome Solutions. I build and maintain full-stack web and mobile applications using TypeScript, Next.js, React, React Native, Node.js, and NestJS, backed by PostgreSQL, MongoDB, Redis, Docker, and CI/CD.
 
 
   <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="400" height="320" />
